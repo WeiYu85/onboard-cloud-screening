@@ -4,7 +4,7 @@ Int8 MobileNet-U-Net cloud masking and downlink savings on Sentinel-2 L1C (Cloud
 
 > **Question.** What is the smallest int8-quantized cloud-segmentation model that preserves cloud-mask quality, and how many bytes does discarding cloudy tiles save?
 
-Paper: **DOI Pending** · Code archive: **DOI Pending** · Licence: MIT (code), CC0 (data), see `NOTICE.md`
+Paper:`10.5281/zenodo.2453627` · Code archive: `10.5281/zenodo.25454161` · Licence: MIT (code), CC0 (data), see `NOTICE.md`
 
 ## Summary of findings
 
