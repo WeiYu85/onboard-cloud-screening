@@ -1,0 +1,15 @@
+# Python 3.13
+torch==2.11.0
+torchvision
+timm==1.0.30
+onnx==1.23.2
+onnxruntime==1.32.0
+mlstac==0.1.7
+
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+requests
+rasterio

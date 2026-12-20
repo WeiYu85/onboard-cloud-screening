@@ -1,0 +1,26 @@
+# data, checkpoints, scratch (regenerable or too large; see docs/DATA.md and docs/MODELS.md)
+dataset-cache/
+models/
+working/
+work_synth/
+*.npy
+*.npy.part
+*.pt
+*.onnx
+
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# keep the small result files
+!results/paper_exports/*.csv
+!results/paper_exports/manifest.json

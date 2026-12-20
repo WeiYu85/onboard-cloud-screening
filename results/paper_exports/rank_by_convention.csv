@@ -1,0 +1,14 @@
+model,strict,lenient,thin_excluded
+ref_w100,1,1,1
+w050,3,4,2
+w050_dep4,4,5,5
+w035_d16,8,9,10
+w035_dep4,10,11,11
+ref_w100_scratch,2,3,4
+w050_nokd,12,6,6
+w050_dep4_scratch,7,7,7
+w035_d16_nokd,11,12,12
+w035_d16_nocw,6,8,8
+ref_w100_ds2,5,2,3
+w035_d16_ds2,9,10,9
+w035_d16_rgb,13,13,13

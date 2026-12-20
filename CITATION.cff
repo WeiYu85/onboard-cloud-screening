@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the results, please cite the paper and this repository."
+title: "How Small Can an Onboard Cloud Screener Get? Int8 MobileNet-U-Net Cloud Masking and Downlink Savings on Sentinel-2 L1C"
+type: software
+authors:
+  - family-names: "Bui"
+    given-names: "Vu"
+    orcid: "https://orcid.org/0009-0008-9331-0740"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/WeiYu85/onboard-cloud-screening"
+# doi: ""
+keywords:
+  - onboard processing
+  - cloud detection
+  - int8 quantization
+  - Sentinel-2
+  - CloudSEN12+
+  - downlink reduction
