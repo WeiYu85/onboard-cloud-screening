@@ -1,8 +1,10 @@
 # data, checkpoints, scratch (regenerable or too large; see docs/DATA.md and docs/MODELS.md)
-dataset-cache/
+dataset-cache/*
+!dataset-cache/*_meta.csv
 models/
 working/
 work_synth/
+cloudsen12_weights/
 *.npy
 *.npy.part
 *.pt
@@ -24,3 +26,7 @@ Thumbs.db
 # keep the small result files
 !results/paper_exports/*.csv
 !results/paper_exports/manifest.json
+!results/paper_exports/*.npz
+!results/baseline/*.csv
+!results/baseline/*.json
+!results/baseline/counts_*.npz

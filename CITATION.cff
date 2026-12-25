@@ -6,11 +6,11 @@ authors:
   - family-names: "Bui"
     given-names: "Vu"
     orcid: "https://orcid.org/0009-0008-9331-0740"
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.1.0"
+date-released: "2026-12-25"   # set to the date of the GitHub release
 license: MIT
 repository-code: "https://github.com/WeiYu85/onboard-cloud-screening"
-doi: "10.5281/zenodo.25453627"
+doi: "10.5281/zenodo.25453627"   # keep if this is the concept DOI (all versions); otherwise use the v1.1.0 version DOI
 keywords:
   - onboard processing
   - cloud detection

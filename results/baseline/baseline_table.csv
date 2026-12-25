@@ -1,0 +1,4 @@
+model,F1 strict,F1 lenient,lenient 95% lower,F1 thin-excl,thick IoU,thin IoU,tau,savings %,test FDR %,oracle %,frac of oracle,params_M,fp32_ms_median,fp32_ms_p95
+UNetMobV2_V2,0.93,0.924,0.915,0.94,0.851,0.508,0.4,37.457,2.195,40.624,0.922,6.632,355.085,409.439
+dtacs4bands,0.882,0.861,0.846,0.875,0.759,0.34,0.3,30.83,1.406,40.624,0.759,10.047,,
+tree,0.633,0.61,0.588,0.634,0.526,0.062,,,,40.624,,,,

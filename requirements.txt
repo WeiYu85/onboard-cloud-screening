@@ -1,10 +1,14 @@
-# Python 3.13
+# Python 3.13 (main pipeline). The external-baseline run used Python 3.11.9 and torch 2.12.1 (see docs/definitions.md).
 torch==2.11.0
 torchvision
 timm==1.0.30
 onnx==1.23.2
 onnxruntime==1.32.0
 mlstac==0.1.7
+
+# external baselines (notebooks/baseline-cloudsen12.ipynb)
+cloudsen12_models==1.0.2
+georeader-spaceml==2.4.3
 
 numpy
 pandas

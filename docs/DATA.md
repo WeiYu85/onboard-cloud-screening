@@ -1,3 +1,4 @@
+
 # Data
 
 ## Source
@@ -19,11 +20,11 @@ Only patches with expert (`label_type == "high"`) labels are used. The official 
 
 For each split name `train`, `val`, `test`, `scenes`:
 
-| File                 | Content                                                                                                                                                                                                  |
-| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `{split}_X.npy`    | uint16, shape `(N, 4, 512, 512)` (scenes: `(8, 4, 2048, 2048)`). Bands in order B02, B03, B04, B08. Digital numbers; reflectance = DN / 10000 with **no offset** (`DN_OFFSET = 0`)           |
-| `{split}_Y.npy`    | uint8, shape `(N, 512, 512)` (scenes: `(8, 2048, 2048)`). Values 0 to 3 are the classes; **255 = ignored**                                                                                     |
-| `{split}_meta.csv` | Metadata rows of the source patches (test columns include `roi_id`, `equi_id`, `s2_id`, `s2_date`, `thick_percentage`, `thin_percentage`, `cloud_shadow_percentage`, `clear_percentage`) |
+| File                 | Content                                                                                                                                                                                                                                                    |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `{split}_X.npy`    | uint16, shape `(N, 4, 512, 512)` (scenes: `(8, 4, 2048, 2048)`). Bands in order B02, B03, B04, B08. Digital numbers; reflectance = DN / 10000 with **no offset** (`DN_OFFSET = 0`)                                                             |
+| `{split}_Y.npy`    | uint8, shape `(N, 512, 512)` (scenes: `(8, 2048, 2048)`). Values 0 to 3 are the classes; **255 = ignored**                                                                                                                                       |
+| `{split}_meta.csv` | Metadata rows of the source patches (test columns include `roi_id`, `equi_id`, `s2_id`, `s2_date`, `thick_percentage`, `thin_percentage`, `cloud_shadow_percentage`, `clear_percentage`). **Committed to git** in `dataset-cache/` |
 
 Patches are zero-padded to 512 (and 2000 to 2048). Padded pixels are marked 255 where the sum over all 13 bands is zero, and are ignored in every loss and metric (about 1.2% of pixels in the 509 px sets).
 
@@ -31,15 +32,24 @@ Preprocessing at run time: reflectance clipped to [0, 1], standardized with one 
 
 ## Size
 
-Roughly 24 GB in total (author's arithmetic: train inputs about 17.8 GB, validation and test inputs about 3.2 GB, labels about 2.7 GB, scenes about 0.3 GB). The files are not committed to git.
+Roughly 24 GB in total (author's arithmetic: train inputs about 17.8 GB, validation and test inputs about 3.2 GB, labels about 2.7 GB, scenes about 0.3 GB). The `.npy` files are not committed to git; the four small `*_meta.csv` files are.
 
 ## Rebuilding
 
-Run `build-cache.ipynb`, or run `cloud-screening-v2.ipynb` with `USE_PREBUILT_CACHE: false`. Then record checksums:
+Run `notebooks/build-cache.ipynb`, or run `notebooks/cloud-screening-v2.ipynb` with `USE_PREBUILT_CACHE: false`. Then record checksums:
 
 ```bash
 python scripts/make_checksums.py dataset-cache --out docs/dataset-checksums.txt
 ```
+
+## Baseline data access (v1.1.0)
+
+`notebooks/baseline-cloudsen12.ipynb` does not create a new cache. The two released networks need 13 bands, so it re-reads the validation and test patches from `isp-uv-es/CloudSEN12Plus` with `mlstac`, a few patches at a time, and checks them against the existing four-band cache:
+
+- labels and four-band pixels are identical on the first and last eight patches of each split;
+- the per-patch scored-pixel totals of `results/paper_exports/v2_counts.npz` equal those computed from the local cache for all 975 test patches.
+
+The predicted masks (`P_*.npy`, about 255 MB per model for the test split) and tile-byte caches are written to `working/baseline/` and are git-ignored. The small per-patch count files (`counts_*.npz`) are committed under `results/baseline/`.
 
 ## Class statistics (from the notebook)
 

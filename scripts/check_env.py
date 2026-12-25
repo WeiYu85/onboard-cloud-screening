@@ -12,6 +12,8 @@ PINNED = {
     "onnx": "1.23.2",
     "onnxruntime": "1.32.0",
     "mlstac": "0.1.7",
+    "cloudsen12_models": "1.0.2",
+    "georeader-spaceml": "2.4.3",
 }
 EXPECTED_PYTHON = (3, 13)
 
