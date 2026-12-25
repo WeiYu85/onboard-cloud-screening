@@ -2,7 +2,7 @@
 
 ## `paper_exports/`
 
-Files written by the final cells of `cloud-screening-v2.ipynb`:
+Files written by `cloud-screening-v2.ipynb`:
 
 | File                                                                            | Content                                                                                                                                                                                  |
 | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -24,7 +24,7 @@ Files written by the final cells of `cloud-screening-v2.ipynb`:
 
 ## `baseline/`
 
-Written by `notebooks/baseline-cloudsen12.ipynb` (external anchors, paper Section 5.9):
+Written by `notebooks/baseline-cloudsen12.ipynb`:
 
 | File                      | Content                                                                                                                                                |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |

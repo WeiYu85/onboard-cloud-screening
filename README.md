@@ -65,8 +65,6 @@ All numbers come from `results/baseline/`. The released weights are CC BY-NC 4.0
 
 ## Setup
 
-Python 3.13 is what the reported main runs used.
-
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
@@ -77,7 +75,7 @@ python scripts/check_env.py
 
 ## Reproducing the results
 
-1. **Build the cache** (needs internet and the `mlstac` loader): run `build-cache.ipynb`, or set `USE_PREBUILT_CACHE` to `False` in `cloud-screening-v2.ipynb` so it builds its own. It keeps expert ("high") labels only: 8,490 train, 535 validation and 975 test patches of 509 px, plus eight 2000 px test scenes.
+1. **Build the cache**: run `build-cache.ipynb`, or set `USE_PREBUILT_CACHE` to `False` in `cloud-screening-v2.ipynb` so it builds its own. It keeps expert ("high") labels only: 8,490 train, 535 validation and 975 test patches of 509 px, plus eight 2000 px test scenes.
 2. **Set paths.** The notebook reads its configuration from the `CFG` dictionary and from an optional `CFG_OVERRIDE` environment variable (JSON), for example:
 
    ```bash
