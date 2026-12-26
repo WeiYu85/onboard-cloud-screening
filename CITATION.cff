@@ -14,7 +14,9 @@ doi: "10.5281/zenodo.25453627"
 keywords:
   - onboard processing
   - cloud detection
-  - int8 quantization
   - Sentinel-2
   - CloudSEN12+
   - downlink reduction
+  - MobiletNet
+  - U-Net
+  - INT8 quantization
