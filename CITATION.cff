@@ -10,7 +10,7 @@ version: "1.1.0"
 date-released: "2026-12-26"
 license: MIT
 repository-code: "https://github.com/WeiYu85/onboard-cloud-screening"
-doi: "10.5281/zenodo.25453627" # Update this
+doi: "10.5281/zenodo.25453627"
 keywords:
   - onboard processing
   - cloud detection
