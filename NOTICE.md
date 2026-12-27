@@ -29,7 +29,7 @@ Encoders are initialised from ImageNet-pretrained MobileNetV2 weights distribute
 
 - The pretrained networks `UNetMobV2_V2` and `dtacs4bands` come from the `cloudsen12_models` package (ISP group, University of Valencia) and are released under **CC BY-NC 4.0** (non-commercial). They are downloaded at run time from https://huggingface.co/isp-uv-es/cloudsen12_models and are **not** stored in this repository. Do not use them commercially.
 - The `cloudsen12_models` Python package itself is installed from PyPI (version 1.0.2) and is published under its own licence (LGPL-3.0, as stated on the model card).
-- The decision-tree baseline is trained by `notebooks/baseline-cloudsen12.ipynb` on the CC0 CloudSEN12+ training split and is not distributed.
+- The decision-tree baseline is trained by `notebooks/cloudsen12-baseline.ipynb` on the CC0 CloudSEN12+ training split and is not distributed.
 
 ## Third-party software
 
