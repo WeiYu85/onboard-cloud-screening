@@ -4,7 +4,7 @@ Int8 MobileNet-U-Net cloud masking and downlink savings on Sentinel-2 L1C (Cloud
 
 > **Question.** What is the smallest int8-quantized cloud-segmentation model that preserves cloud-mask quality, and how many bytes does discarding cloudy tiles save?
 
-Paper: `10.5281/zenodo.25656008`  
+Paper: `10.5281/zenodo.25656008`
 
 Code archive v1.1.0: `10.5281/zenodo.25655916`
 
@@ -50,7 +50,7 @@ All numbers come from `results/baseline/`. The released weights are CC BY-NC 4.0
 │   ├── build-cache.ipynb            # builds the cached CloudSEN12+ subset
 │   ├── cloud-screening-v1.ipynb     # earlier pipeline
 │   ├── cloud-screening-v2.ipynb     # final pipeline: train, quantize, evaluate, savings, demo, exports
-│   └── baseline-cloudsen12.ipynb    # external anchors: released models + decision tree, paired comparison
+│   └── cloudsen12-baseline.ipynb    # external anchors: released models + decision tree, paired comparison
 ├── docs/
 │   ├── definitions.md               # frozen definitions and the deviations log
 │   ├── DATA.md                      # cache contents, how it was built, checksums

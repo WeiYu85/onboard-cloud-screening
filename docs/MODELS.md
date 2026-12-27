@@ -33,7 +33,7 @@ Total: 23 FP32 checkpoints and 15 QAT checkpoints. "KB" means 1024 bytes; main-m
 
 ## External baseline weights (downloaded at run time, not in this repository)
 
-Used only by `notebooks/baseline-cloudsen12.ipynb`. Package `cloudsen12_models` 1.0.2; source https://huggingface.co/isp-uv-es/cloudsen12_models; weights licence **CC BY-NC 4.0** (non-commercial; see `NOTICE.md`).
+Used only by `notebooks/cloudsen12-baseline.ipynb`. Package `cloudsen12_models` 1.0.2; source https://huggingface.co/isp-uv-es/cloudsen12_models; weights licence **CC BY-NC 4.0** (non-commercial; see `NOTICE.md`).
 
 | Name         | Trained on (model card)                                    | Input used here                 | Parameters | File            | Size                | SHA-256                                                              |
 | ------------ | ---------------------------------------------------------- | ------------------------------- | ---------- | --------------- | ------------------- | -------------------------------------------------------------------- |

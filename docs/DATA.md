@@ -1,4 +1,3 @@
-
 # Data
 
 ## Source
@@ -44,7 +43,7 @@ python scripts/make_checksums.py dataset-cache --out docs/dataset-checksums.txt
 
 ## Baseline data access (v1.1.0)
 
-`notebooks/baseline-cloudsen12.ipynb` does not create a new cache. The two released networks need 13 bands, so it re-reads the validation and test patches from `isp-uv-es/CloudSEN12Plus` with `mlstac`, a few patches at a time, and checks them against the existing four-band cache:
+`notebooks/cloudsen12-baseline.ipynb` does not create a new cache. The two released networks need 13 bands, so it re-reads the validation and test patches from `isp-uv-es/CloudSEN12Plus` with `mlstac`, a few patches at a time, and checks them against the existing four-band cache:
 
 - labels and four-band pixels are identical on the first and last eight patches of each split;
 - the per-patch scored-pixel totals of `results/paper_exports/v2_counts.npz` equal those computed from the local cache for all 975 test patches.

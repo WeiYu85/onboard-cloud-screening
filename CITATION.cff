@@ -10,13 +10,17 @@ version: "1.1.0"
 date-released: "2026-12-26"
 license: MIT
 repository-code: "https://github.com/WeiYu85/onboard-cloud-screening"
-doi: "10.5281/zenodo.25656008"
+doi: "10.5281/zenodo.25655916"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25656008"
+    description: "Paper (preprint, version 2)"
 keywords:
   - onboard processing
   - cloud detection
+  - int8 quantization
   - Sentinel-2
   - CloudSEN12+
   - downlink reduction
-  - MobiletNet
+  - MobileNet
   - U-Net
-  - INT8 quantization

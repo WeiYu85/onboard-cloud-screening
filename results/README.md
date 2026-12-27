@@ -24,7 +24,7 @@ Files written by `cloud-screening-v2.ipynb`:
 
 ## `baseline/`
 
-Written by `notebooks/baseline-cloudsen12.ipynb`:
+Written by `notebooks/cloudsen12-baseline.ipynb`:
 
 | File                      | Content                                                                                                                                                |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
