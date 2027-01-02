@@ -9,7 +9,7 @@ L1C (CloudSEN12+).
 
 Paper: `10.5281/zenodo.25656008`
 
-Code archive v1.1.1: `10.5281/zenodo.25867154`
+Code archive: `10.5281/zenodo.25454160`
 
 Licence: MIT (code), CC0 (data), see `NOTICE.md`
 
