@@ -1,4 +1,3 @@
-
 # Frozen definitions and deviations log
 
 This file fixes the definitions used in the paper and lists every place where the work departs from the plan. Section numbers refer to the paper.
@@ -27,7 +26,7 @@ The positive class is the **unusable pixel**. F1 is computed from pooled confusi
 - Minimum Δ = reference F1 minus the lower bound. A negative value means the lower bound is above the reference.
 - Intervals are 95% percentile intervals from 1,000 bootstrap resamples of test regions (seed 0; validation uses seed 1). All models share the resamples, so differences are paired.
 - Main models use seeds 42, 43 and 44; control and extra variants use seed 42 only.
-- "Size" is the int8 file size in bytes divided by 1024 ("KB"). Parameters, MACs at 512² and estimated peak activation memory are also reported.
+- "Size" is the int8 file size in bytes divided by 1000 ("kB"). Parameters, MACs at 512² and estimated peak activation memory are also reported.
 
 ## 4. Models and training
 
@@ -62,7 +61,7 @@ The positive class is the **unusable pixel**. F1 is computed from pooled confusi
 - Required pixel rate R = (W/g)(v/g) with swath W = 290 km, ground sample distance g = 10 m and ground speed v = 6.6 km/s: 19.1 Mpx/s. Capacity = (blk·ds)² / latency; margin = capacity / R.
 - Peak activation memory from graph liveness with int8 activations, weights excluded, no in-place reuse.
 
-## 8. External baselines (added in v1.1.0)
+## 8. External baselines
 
 - Same 975 test patches, 535 validation patches, padded canvases, three conventions, bootstrap resamples and tile policy as the main models.
 - `UNetMobV2_V2` (all 13 bands) and `dtacs4bands` (B08, B04, B03, B02) are used as released (cloudsen12_models 1.0.2), at FP32, on DN / 10,000, with no fine-tuning, calibration or standardization on our data.
@@ -70,7 +69,7 @@ The positive class is the **unusable pixel**. F1 is computed from pooled confusi
 - τ for the baselines is chosen on validation with the same grid and budget.
 - Decision tree: depth 6, minimum 500 samples per leaf; features B02, B03, B04, B08, (B08 − B04) / (B08 + B04) and the mean of the four bands; 300 random training patches × up to 4,000 labelled pixels; seed 0.
 - Paired differences are baseline minus our model on shared bootstrap resamples. Per-patch counts: `results/paper_exports/v2_counts.npz` (main models) and `results/baseline/counts_*.npz` (baselines).
-- Baseline sizes are FP32 file sizes in KB (1,024 bytes).
+- Baseline sizes are FP32 file sizes in kB (1,000 bytes).
 
 ## 9. Deviations log
 
