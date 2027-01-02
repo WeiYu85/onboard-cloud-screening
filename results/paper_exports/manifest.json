@@ -1,7 +1,7 @@
 {
   "config": {
     "USE_SYNTHETIC": false,
-    "WORKDIR": "/kaggle/working/",
+    "WORKDIR": "/kaggle/working",
     "SEED": 42,
     "SEEDS": [
       42,

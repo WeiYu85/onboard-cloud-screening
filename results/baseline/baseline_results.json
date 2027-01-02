@@ -193,8 +193,8 @@
  "cost": {
   "UNetMobV2_V2": {
    "params_M": 6.63226,
-   "fp32_ms_median": 355.0854000000072,
-   "fp32_ms_p95": 409.43919500045916
+   "fp32_ms_median": 335.38085000327555,
+   "fp32_ms_p95": 353.56320501014125
   },
   "dtacs4bands": {
    "params_M": 10.047014
@@ -840,7 +840,7 @@
   {
    "model": "tree",
    "kind": "trivial (decision tree)",
-   "size_KB": 12.41796875,
+   "size_KB": NaN,
    "params_M": NaN,
    "F1_strict": 0.6332595271312751,
    "lo_strict": 0.6105388738875611,
